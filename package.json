@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "server": "npm install --prefix backend  && npm run start --prefix backend",
+    "client": "npm install --prefix frontend && npm run start --prefix frontend",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
